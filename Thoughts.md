@@ -6,6 +6,7 @@ Am happy to be joining the Vocalink team and will be learning DITA in-depth, whi
 It is going to be an interesting ride and I am saddled up for it!
 
 
-
+|column 1|column 2|column 3|column 4
+---|---|---|---
  
 
