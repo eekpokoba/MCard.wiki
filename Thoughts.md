@@ -1,4 +1,4 @@
-# Grateful for this opportunity
+ ![Bird](https://parade.com/wp-content/uploads/2020/06/iStock-481057316.jpg)# Grateful for this opportunity
 
 ## What's going through my mind now?
 
