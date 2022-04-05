@@ -12,5 +12,14 @@ It is going to be an interesting ride and I am saddled up for it!
 
 
 [aekpokoba@gmail.com](mailtoaekpokoba@gmail.com)
+
+# Table of Content
+
+##Cover Letter (#Grateful for this opportunity)
+##Introduction
+##Company Documents
+##Contract Documents
+##Reference List
+##List of Assets
  
 
