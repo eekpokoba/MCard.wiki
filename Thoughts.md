@@ -15,11 +15,11 @@ It is going to be an interesting ride and I am saddled up for it!
 
 # Table of Content
 
-[Cover Letter] (#Grateful-for-this-opportunity)
-Introduction
-Company Documents
-Contract Documents
-Reference List
-List of Assets
+1. Cover Letter (#Grateful-for-this-opportunity)
+2. Introduction
+3. Company Documents
+4. Contract Documents
+5. Reference List
+6. List of Assets
  
 
