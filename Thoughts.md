@@ -8,5 +8,6 @@ It is going to be an interesting ride and I am saddled up for it!
 
 |column 1|column 2|column 3|column 4
 ---|---|---|---
+|column 1 text|column 2 text|column 3 text|column 4 text
  
 
