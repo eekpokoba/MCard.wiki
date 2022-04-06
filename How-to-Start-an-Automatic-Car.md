@@ -6,47 +6,49 @@
 Here we will describe how to switch on the ignition of an automatic car with the push to start button.
 
 ### Detailed Overview
+
 The vehicle we will be describing here is the one with a push to start button and not the one with a physical key.
-![push to start button](data:image/jpeg;base64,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)
 
-Task topic:
+![push to start button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP__ZLXkKTX_hNaQItAKJCEEbMRfJMyOxIDkSdUwmSe8xg_RXnIa-neOnC8pYszfDyPq4&usqp=CAU)
 
-
-
-## Task
+## Steps for Starting an automatic car with "push to start/stop" button)
 
 ### Summary
 
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+We will explore the steps to perform to start a car with a "push to start/stop" button.
 
 ### Prerequisites
 
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+In order to carry out this activity, you must have an automatic vehicle equipped with the "push to start" button. 
 
 ### Steps
 
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Get into the driver's seat of the vehicle and close the door.
+
+2. Ensure that the car gear stick is on the "P"/park position as in the image below.
+
+![Park Position](https://www.mastermechanicsauto.com/wp-content/uploads/2019/01/Mercedes-Automatic-Transmission-Gear-Lever.jpg)
+
+3. Press down on the brake of the car, like in the image below.
+
+![brake pedal](https://www.learn-automatic.com/wp-content/uploads/2020/06/brake-pedal-pressed.gif)
+
+4. With your leg still pressing down on the brake, press firmly on the "push to start" button (see image below)
+
+![push to start button](https://mycardoeswhat.org/wp-content/uploads/2015/06/RickScout-Push-Button-Start-Vlg.jpg)
 
 ### Result
 
-_In this section provide information on the expected result, once the user performs the steps of the task._
+When steps 1-4 are done correctly, the lights on the car dashboard will come on like in the pictures below and the vehicle engine will come on.
 
-### Example
-
-_In this section example on performing the steps to achieve the expected result._
-
-
-
-Reference topic:
+![dashboard](https://media.istockphoto.com/photos/modern-car-instrument-dashboard-panel-in-night-time-picture-id514841736?k=20&m=514841736&s=612x612&w=0&h=Nuuuw5yp2kBYsunmAD2S9qMtIBymIjTw1xODQkQCMm0=)
 
 
 
 ## Reference
 
-### Summary
-
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-
-### <Freestyle Heading>
-
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+|Parts of the Car.    | Description|
+|---                  |---         |
+|Push to Start Button |When pressed, turns the ignition/engine on or off|
+|Brake                |When pressed down enables the car to start when the car is parked. When the car is in motion, it enables the car come to a halt when pressed|
+|Accelerator          |revs' up the engine of the car when pressed with the car in a stationary position. Enables the car increase speed when pressed down whilst the car is in motion|
