@@ -1,5 +1,5 @@
 
-## How to Start an Automatic Car
+## How to Start an Automatic Car.
 
 ### Summary
 
@@ -39,7 +39,7 @@ In order to carry out this activity, you must have an automatic vehicle equipped
 
 ### Result
 
-When steps 1-4 are done correctly, the lights on the car dashboard will come on like in the pictures below and the vehicle engine will come on.
+The lights on the car dashboard will come on like in the pictures below and the vehicle engine will come on.
 
 ![dashboard](https://media.istockphoto.com/photos/modern-car-instrument-dashboard-panel-in-night-time-picture-id514841736?k=20&m=514841736&s=612x612&w=0&h=Nuuuw5yp2kBYsunmAD2S9qMtIBymIjTw1xODQkQCMm0=)
 
